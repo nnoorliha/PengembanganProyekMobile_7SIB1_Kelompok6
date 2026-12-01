@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "MAS AW Gedung Johor",
+    "slug": "school-profile-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/school-icon.png",
+    "scheme": "masawgj",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.masawgj.schoolprofile",
+      "icon": "./assets/images/school-icon.png",
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/images/school-icon.png"
+      },
+      "package": "com.masawgj.schoolprofile",
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "server",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0B3D23",
+          "image": "./assets/images/school-icon.png",
+          "imageWidth": 170
+        }
+      ],
+      "expo-secure-store",
+      "expo-sharing"
+    ],
+    "extra": {
+      "apiBaseUrl": "https://johor.mas-alwashliyah.com"
+    },
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
